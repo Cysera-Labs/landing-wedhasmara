@@ -15,30 +15,30 @@ function ArrowIcon() {
   )
 }
 
-function PlaneIcon() {
+function TicketIcon() {
   return (
     <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <path d="m27.5 4.5-8 23-4.25-9-9-4.25 21.25-9.75Z" />
-      <path d="m15.25 18.5 7.5-7.5" />
+      <path d="M5 8h22v4a3 3 0 0 0 0 6v4H5v-4a3 3 0 0 0 0-6V8Z" />
+      <path d="M18 11v2m0 4v2" />
     </svg>
   )
 }
 
-function RouteIcon() {
+function HotelIcon() {
   return (
     <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <circle cx="8" cy="24" r="3" />
-      <circle cx="24" cy="8" r="3" />
-      <path d="M11 24h3a5 5 0 0 0 5-5v-6a5 5 0 0 1 5-5" />
+      <path d="M5 27V11l11-6 11 6v16M3 27h26" />
+      <path d="M10 15h2m8 0h2m-12 5h2m8 0h2m-7 7v-5h6v5" />
     </svg>
   )
 }
 
-function ShipIcon() {
+function TourIcon() {
   return (
     <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <path d="M5 18h22l-3 8H8l-3-8Z" />
-      <path d="M10 18V8h12v10M14 8V5h4v3M4 28c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5" />
+      <circle cx="16" cy="16" r="11" />
+      <path d="M5 16h22M16 5a17 17 0 0 1 0 22m0-22a17 17 0 0 0 0 22" />
+      <path d="m12 18 2-4 3 2 3-5" />
     </svg>
   )
 }
@@ -111,9 +111,9 @@ function App() {
           <div className="hero-note">
             <span className="note-line" />
             <p>
-              Perjalanan udara, darat, dan laut
+              Tiket kereta api &amp; pesawat
               <br />
-              untuk tujuan domestik &amp; internasional
+              reservasi hotel &amp; paket wisata
             </p>
           </div>
         </div>
@@ -152,9 +152,9 @@ function App() {
           </h2>
           <div className="intro-description">
             <p>
-              Setiap perjalanan punya cerita. Kami membantu Anda menjelajahi
-              pilihan transportasi udara, darat, dan laut untuk perjalanan
-              domestik maupun internasional.
+              Setiap perjalanan punya cerita. Kami membantu menyiapkan tiket
+              pesawat dan kereta api, reservasi hotel, hingga paket wisata untuk
+              perjalanan domestik maupun internasional.
             </p>
             <a className="text-link" href={instagramUrl} target="_blank" rel="noreferrer">
               Kenali kami lebih dekat <ArrowIcon />
@@ -169,44 +169,43 @@ function App() {
             <div className="section-kicker">
               <span className="section-number">02</span>
               <span className="kicker-line" />
-              <span>Pilihan perjalanan</span>
+              <span>Layanan perjalanan</span>
             </div>
-            <h2>Satu tujuan,<br /><em>banyak cara.</em></h2>
+            <h2>Mulai dari tiket,<br /><em>sampai wisata.</em></h2>
           </div>
           <p>
-            Pilih cara perjalanan yang paling sesuai dengan cerita yang ingin
-            Anda tulis.
+            Pilih layanan yang sesuai untuk rencana perjalanan Anda.
           </p>
         </div>
 
         <div className="service-grid">
           <article className="service-card">
-            <div className="service-topline"><span>01</span><PlaneIcon /></div>
+            <div className="service-topline"><span>01</span><TicketIcon /></div>
             <div>
-              <h3>Jalur udara</h3>
-              <p>Menjangkau tujuan lebih jauh, di dalam maupun luar negeri.</p>
+              <h3>Tiket perjalanan</h3>
+              <p>Tiket kereta api dan pesawat untuk perjalanan Anda.</p>
             </div>
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Tanya perjalanan jalur udara melalui WhatsApp">
+            <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Tanya tiket kereta api dan pesawat melalui WhatsApp">
               <ArrowIcon />
             </a>
           </article>
           <article className="service-card">
-            <div className="service-topline"><span>02</span><RouteIcon /></div>
+            <div className="service-topline"><span>02</span><HotelIcon /></div>
             <div>
-              <h3>Jalur darat</h3>
-              <p>Nikmati perjalanan dan pemandangan di sepanjang jalan.</p>
+              <h3>Reservasi hotel</h3>
+              <p>Bantu siapkan tempat menginap selama perjalanan.</p>
             </div>
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Tanya perjalanan jalur darat melalui WhatsApp">
+            <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Tanya reservasi hotel melalui WhatsApp">
               <ArrowIcon />
             </a>
           </article>
           <article className="service-card">
-            <div className="service-topline"><span>03</span><ShipIcon /></div>
+            <div className="service-topline"><span>03</span><TourIcon /></div>
             <div>
-              <h3>Jalur laut</h3>
-              <p>Temukan pengalaman baru menyusuri perairan nusantara.</p>
+              <h3>Paket wisata</h3>
+              <p>Pilihan paket untuk menjelajahi berbagai destinasi.</p>
             </div>
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Tanya perjalanan jalur laut melalui WhatsApp">
+            <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Tanya paket wisata melalui WhatsApp">
               <ArrowIcon />
             </a>
           </article>
